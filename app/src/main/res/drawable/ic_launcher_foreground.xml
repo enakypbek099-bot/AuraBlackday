@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Корона затмения: алое свечение вокруг тёмного диска -->
+    <path android:pathData="M54,54m-36,0a36,36 0 1,0 72,0a36,36 0 1,0 -72,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="36">
+                <item android:offset="0.0" android:color="#00E11D48" />
+                <item android:offset="0.55" android:color="#00E11D48" />
+                <item android:offset="0.72" android:color="#CCE11D48" />
+                <item android:offset="0.86" android:color="#55E11D48" />
+                <item android:offset="1.0" android:color="#00E11D48" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Тёмный диск затмения под буквой -->
+    <path
+        android:fillColor="#E6000000"
+        android:pathData="M54,54m-25,0a25,25 0 1,0 50,0a25,25 0 1,0 -50,0" />
+
+    <!-- Тонкое кольцо с разрывом -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-27.5,0a27.5,27.5 0 1,0 55,0a27.5,27.5 0 1,0 -55,0"
+        android:strokeColor="#E11D48"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5"
+        android:trimPathEnd="0.86"
+        android:trimPathOffset="0.62" />
+
+    <!-- Буква A: левая нога -->
+    <path
+        android:fillColor="#F4F4F6"
+        android:pathData="M49,26 L59,26 L44,80 L34,80 Z" />
+    <!-- Буква A: правая нога -->
+    <path
+        android:fillColor="#F4F4F6"
+        android:pathData="M49,26 L59,26 L74,80 L64,80 Z" />
+
+    <!-- Разрез лезвия: чёрная выемка в обеих ногах -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M26,62.5 L82,40.5 L82,51.5 L26,73.5 Z" />
+
+    <!-- Алое лезвие -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M26,66 L82,44 L82,48 L26,70 Z" />
+</vector>
